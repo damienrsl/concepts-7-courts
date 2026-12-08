@@ -402,7 +402,7 @@ Un abonné envoie sa tenue et ses prix ; tu dis où il a bien acheté et quoi ch
 Un abonné choisi en commentaire, une friperie ou Vinted, un avant/après ; il garde tout. Règle : 30 € tenus.
 
 - **Preuve chez toi** : Demandé 3 fois en commentaires ; concept n° 7 du 24/11 (meilleur pour la fidélité).
-- **Preuve ailleurs** : Sulivan Gwed 128 k (recherche du 24/11).
+- **Preuve ailleurs** : Pas d'exemple chiffré vérifié : le chiffre noté le 24/11 n'a pas pu être retrouvé dans ses sources.
 - **Pour tourner** : Un abonné à Paris, une demi-journée.
 - **Série** : oui · **Effort** : L
 
