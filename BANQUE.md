@@ -83,7 +83,7 @@ Un objet que tout le monde connaît (un K-Way, une Stan Smith, un Heattech) : ce
 Quatre versions d'une pièce, étiquettes cachées : un testeur les classe du moins cher au plus cher au toucher, puis révélation des prix et ton verdict. Règle : prix révélés un par un.
 
 - **Preuve chez toi** : Concept n° 1 de la recherche du 24/11 (34/40) ; prix contre prix 2,9 abonnés pour 1 000 en essai.
-- **Preuve ailleurs** : Safiya 10,2 M ; HopeScope 7,7 M ; ONE CHANCE, la Samba la moins chère contre la plus chère 1,36 M pour 1 000 abonnés ([YT](https://www.youtube.com/shorts/6ERU58QliB8)).
+- **Preuve ailleurs** : ONE CHANCE, la Samba la moins chère contre la plus chère : 1,36 M de vues pour 1 000 abonnés ([YT](https://www.youtube.com/shorts/6ERU58QliB8)).
 - **Pour tourner** : 4 pièces (achats, revente ensuite), un testeur (Emilio ou un ami). 1 h. En court : la version 4 prix en 60 s.
 - **Série** : oui · **Effort** : M
 
