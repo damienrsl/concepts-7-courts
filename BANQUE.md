@@ -9,7 +9,7 @@ Exclus volontairement : tier list, doudounes en court, copie d'un créateur (cha
 Une pièce en main, son prix du jour, ton verdict en une phrase, puis 3 détails qui le justifient. Règle : le verdict tombe avant la fin, jamais une question sans ton avis.
 
 - **Preuve chez toi** : « Il faut le dire » 126 k vues IG (audit sept.) ; Adidas Japan 23 892 vues à 24 h, 21 ♥ pour 1 000 (14/11) ; sujets « sous-coté » 51 936 vues de médiane contre 8 298 pour la doudoune (audit des intros, 13/11).
-- **Preuve ailleurs** : Luca Gallaccio « Ça vaut quoi ? » K-Way 85 621 ([IG](https://instagram.com/p/DgCN_4xJlv1)) ; GT Vision « or nah » 1,9 M ([YT](https://www.youtube.com/shorts/XeQaObra03Y)).
+- **Preuve ailleurs** : Luca Gallaccio « Ça vaut quoi ? » K-Way 85 621 ([IG](https://instagram.com/p/DgCN_4xJlv1)) ; BillyVisuals « or nah » 1,9 M ([YT](https://www.youtube.com/shorts/XeQaObra03Y)).
 - **Pour tourner** : Chez toi, la pièce, le téléphone. 1 prise + 1 intro de rechange, 15 min.
 - **Série** : oui (une pièce par épisode) · **Effort** : S
 
