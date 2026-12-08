@@ -92,7 +92,7 @@ Quatre versions d'une pièce, étiquettes cachées : un testeur les classe du mo
 Un détail présent sur une pièce courante (la boucle au dos de la chemise, les rivets du 501, le liseré selvedge) : à quoi il sert et ce qu'il dit de la qualité. Règle : le détail en gros plan dès le début.
 
 - **Preuve chez toi** : Pas encore testé chez toi ; ton intro « gros plan matière » a été retenue au test du 13/11.
-- **Preuve ailleurs** : Luca 587 k et 561 k (YouTube) ; Gentleman's Gazette, dos de la veste 178 309 et 7 détails du trench 387 439 ([YT](https://www.youtube.com/shorts/q4vd8l11kSQ)).
+- **Preuve ailleurs** : Luca 588 k et 561 k (YouTube) ; Gentleman's Gazette, dos de la veste 178 309 et 7 détails du trench 387 439 ([YT](https://www.youtube.com/shorts/q4vd8l11kSQ)).
 - **Pour tourner** : Une pièce, macro. 15 min.
 - **Série** : oui (un détail par épisode) · **Effort** : S
 
@@ -305,7 +305,7 @@ Une tenue entière avec un plafond (30 €, 100 €) sur Vinted ou en friperie, 
 - **Preuve ailleurs** : TrouveTaREF (−60 €) 164 254 ; Evon Pluto 1,9 M ([YT](https://www.youtube.com/shorts/Ga_MoAYie1k)) ; La Routine, tenue Vinted 209 177 ([YT](https://www.youtube.com/shorts/rFBAWRs9KD0)).
 - **Pour tourner** : Achats Vinted (1 semaine de livraison), toi qui portes. 45 min de tournage.
 - **Série** : oui · **Effort** : M
-- **À savoir** : Mécanique très jouée en France (Alex Cormac, SunLight) : ta différence = le verdict valeur/prix pièce par pièce, pas la tenue.
+- **À savoir** : Mécanique très jouée en France (Alex Cormac, TrouveTaREF) : ta différence = le verdict valeur/prix pièce par pièce, pas la tenue.
 
 ## 34. Achat-revente, l'écart révélé
 
@@ -321,7 +321,7 @@ Une pièce achetée bas (Vinted, outlet), revendue plus haut : ce qui fait l'éc
 Un magasin qui n'est pas « mode » (Decathlon, Don Quijote, supermarché) avec un budget : ce qui vaut le coup, ce qui ne vaut rien. Règle : un budget, un lieu.
 
 - **Preuve chez toi** : Concept n° 8 de la recherche du 24/11 (27/40, « drôle mais la valeur passe au second plan »).
-- **Preuve ailleurs** : Blippo, Don Quijote 3,2 M ([YT](https://www.youtube.com/shorts/lPNMHN3oA54)) ; AMP chez Walmart 2,8 M.
+- **Preuve ailleurs** : Blippo, Don Quijote 3,2 M ([YT](https://www.youtube.com/shorts/lPNMHN3oA54)) ; AMP chez Walmart 2,8 M (vidéo longue, lien non retrouvé).
 - **Pour tourner** : Sur place, autorisation à vérifier. 1 h.
 - **Série** : oui · **Effort** : M
 
